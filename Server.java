@@ -4,7 +4,7 @@ import java.net.ServerSocket;
 public class Server {
     public static void main(String[] args) {
         try {
-            ServerSocket server =  new ServerSocket(1999);
+            ServerSocket server =  new ServerSocket(5000);
             System.out.println("Auction room opened at port 5000");
 
             while(true){
